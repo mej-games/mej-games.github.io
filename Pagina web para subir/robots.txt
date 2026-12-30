@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mej-games.github.io/sitemap.xml
